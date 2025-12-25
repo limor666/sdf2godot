@@ -1,0 +1,7 @@
+; Engine configuration file.
+; It's best edited using the Godot editor.
+; When making changes by hand, be aware that the parser is not very strict.
+
+[application]
+config/name="check_tree"
+

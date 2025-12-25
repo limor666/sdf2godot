@@ -1,0 +1,9 @@
+
+# Required dependencies
+requests>=2.0.0
+pyassimp>=4.1.3
+sdformat
+
+# Optional dependencies (found in imports, may need manual installation)
+# sdformat16       # Python bindings for SDFormat v16
+
